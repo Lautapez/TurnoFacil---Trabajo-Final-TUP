@@ -546,7 +546,7 @@ El proyecto adopta una **arquitectura desacoplada de tres capas lógicas**:
 * **React**
 * **Vite**
 * **Tailwind CSS**
-* **JavaScript / TypeScript**
+* **JavaScript (JSX)**
 
 ☁️ **Hosting:** Vercel
 
@@ -606,7 +606,7 @@ Hibernate corre en modo `validate`: **no crea tablas**, por eso hay que cargar `
 
 ### 3. Variables de entorno del backend
 
-Credenciales de prueba (entorno local): admin@turnofacil.com / <tu-clave-de-admin>
+Credenciales del administrador inicial: las que definas en `ADMIN_EMAIL` y `ADMIN_PASSWORD` (por ejemplo `admin@ejemplo.com` / `<tu-clave-de-admin>`). No se publican claves reales en el repositorio.
 
 Copiar `backend/.env.example` a `backend/.env` y completarlo (la tabla de variables está en [Contratos de API REST](#-contratos-de-api-rest)). Como mínimo hay que definir `JWT_SECRET` (32+ caracteres; se puede generar con `openssl rand -base64 48`), la contraseña de la base y `ADMIN_EMAIL` / `ADMIN_PASSWORD` para el primer administrador.
 
@@ -630,7 +630,7 @@ O definirlas en la configuración de ejecución del IDE (IntelliJ / VS Code). El
 3. Hacé clic derecho sobre la clase → **More Run/Debug** → **Modify Run Configuration...**.
 4. Activá **Environment variables** y cargá las variables separadas por `;` (ejemplo):
 
-DB_URL=jdbc:postgresql://localhost:5432/turnofacil;DB_USERNAME=postgres;DB_PASSWORD=TU_CONTRASEÑA;JWT_SECRET=TU_CLAVE_SECRETA_DE_32_CARACTERES_MINIMO;ADMIN_EMAIL=admin@turnofacil.com;ADMIN_PASSWORD=<tu-clave-de-admin>;CORS_ALLOWED_ORIGINS=http://localhost:5173
+DB_URL=jdbc:postgresql://localhost:5432/turnofacil;DB_USERNAME=postgres;DB_PASSWORD=TU_CONTRASEÑA;JWT_SECRET=TU_CLAVE_SECRETA_DE_32_CARACTERES_MINIMO;ADMIN_EMAIL=admin@ejemplo.com;ADMIN_PASSWORD=<tu-clave-de-admin>;CORS_ALLOWED_ORIGINS=http://localhost:5173
 
 5. Guardá con **Apply** y **OK**, y ejecutá **`TurnofacilBackendApplication`** con **Run** (`▶`) hasta ver que levanta en el puerto `8080`.
 
