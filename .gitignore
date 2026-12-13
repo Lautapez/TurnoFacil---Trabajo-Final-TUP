@@ -54,3 +54,5 @@ Thumbs.db
 # Archivos temporales
 *.tmp
 *.swp
+
+database/seed.sql
